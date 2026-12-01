@@ -1,1 +1,7 @@
-# gift-tracker
+# Gift Tracker
+
+Version 1.2.0
+
+Local-first PWA for gifts for any occasion. Create events, assign recipients and optional event-specific budgets, track purchases and gift statuses, and retain history. Annual events can be copied to the next year with fresh budgets and gifts. Settings supports custom workflow statuses and JSON/CSV backups. Google Drive synchronization is not configured. Export a JSON backup regularly.
+
+[Open Gift Tracker](https://markz68.github.io/gift-tracker/)
